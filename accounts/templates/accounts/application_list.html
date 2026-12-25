@@ -1,0 +1,243 @@
+
+{% extends 'accounts/base.html' %}
+
+{% block content %}
+
+<div class="applications-page">
+
+    <!-- Page Header -->
+
+    <div class="applications-header">
+
+        <div>
+            <h1 class="page-title">My Job Applications</h1>
+            <p class="page-subtitle">
+                Manage and track all your job applications.
+            </p>
+        </div>
+
+        <a href="{% url 'add_application' %}" class="btn btn-primary btn-lg">
+            + Add Application
+        </a>
+
+    </div>
+
+    <!-- Bootstrap Messages -->
+
+    {% if messages %}
+        {% for message in messages %}
+
+            <div class="alert alert-success alert-dismissible fade show"
+                 role="alert">
+
+                {{ message }}
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="alert"
+                        aria-label="Close">
+                </button>
+
+            </div>
+
+        {% endfor %}
+    {% endif %}
+
+    <!-- Search and Sorting -->
+
+    <div class="filter-section">
+
+        <form method="GET" class="search-form">
+
+            <input
+                type="text"
+                name="search"
+                placeholder="Search company or role..."
+                value="{{ request.GET.search }}"
+                class="form-control"
+            >
+
+            <select name="sort" class="form-select">
+
+                <option value="" {% if request.GET.sort != 'oldest' %}selected{% endif %}>
+                    Newest First
+                </option>
+
+                <option value="oldest" {% if request.GET.sort == 'oldest' %}selected{% endif %}>
+                    Oldest First
+                </option>
+
+            </select>
+
+            {% if request.GET.status %}
+                <input type="hidden"
+                       name="status"
+                       value="{{ request.GET.status }}">
+            {% endif %}
+
+            <button type="submit" class="btn btn-primary">
+                Apply
+            </button>
+
+        </form>
+
+        <a href="{% url 'application_list' %}"
+           class="btn btn-secondary">
+            Clear Filters
+        </a>
+
+    </div>
+
+    <!-- Status Filters -->
+
+    <div class="status-filters">
+
+        <a class="filter-tab {% if not request.GET.status %}active{% endif %}"
+           href="{% url 'application_list' %}?{% if request.GET.search %}search={{ request.GET.search }}&{% endif %}{% if request.GET.sort %}sort={{ request.GET.sort }}{% endif %}">
+            All
+        </a>
+
+        <a class="filter-tab {% if request.GET.status == 'APPLIED' %}active{% endif %}"
+           href="{% url 'application_list' %}?status=APPLIED{% if request.GET.search %}&search={{ request.GET.search }}{% endif %}{% if request.GET.sort %}&sort={{ request.GET.sort }}{% endif %}">
+            Applied
+        </a>
+
+        <a class="filter-tab {% if request.GET.status == 'INTERVIEW' %}active{% endif %}"
+           href="{% url 'application_list' %}?status=INTERVIEW{% if request.GET.search %}&search={{ request.GET.search }}{% endif %}{% if request.GET.sort %}&sort={{ request.GET.sort }}{% endif %}">
+            Interview
+        </a>
+
+        <a class="filter-tab {% if request.GET.status == 'SELECTED' %}active{% endif %}"
+           href="{% url 'application_list' %}?status=SELECTED{% if request.GET.search %}&search={{ request.GET.search }}{% endif %}{% if request.GET.sort %}&sort={{ request.GET.sort }}{% endif %}">
+            Selected
+        </a>
+
+        <a class="filter-tab {% if request.GET.status == 'REJECTED' %}active{% endif %}"
+           href="{% url 'application_list' %}?status=REJECTED{% if request.GET.search %}&search={{ request.GET.search }}{% endif %}{% if request.GET.sort %}&sort={{ request.GET.sort }}{% endif %}">
+            Rejected
+        </a>
+
+    </div>
+
+    <!-- Applications Table -->
+
+    <div class="applications-table-section">
+
+        <div class="table-responsive">
+
+            <table class="table table-hover align-middle">
+
+                <thead class="table-light">
+
+                    <tr>
+                        <th>Company</th>
+                        <th>Role</th>
+                        <th>Status</th>
+                        <th>Applied Date</th>
+                        <th>Actions</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    {% for application in applications %}
+
+                    <tr>
+
+                        <td class="company-name">
+                            <a href="{% url 'application_detail' application.id %}">
+                                {{ application.company }}
+                            </a>
+                        </td>
+
+                        <td>
+                            {{ application.role }}
+                        </td>
+
+                        <td>
+                            <span class="status-badge {{ application.status|lower }}">
+                                {{ application.status }}
+                            </span>
+                        </td>
+
+                        <td>
+                            {{ application.applied_date|date:"M d, Y" }}
+                        </td>
+
+                        <td>
+
+                            <div class="action-buttons">
+
+                                <a href="{% url 'edit_application' application.id %}"
+                                   class="btn btn-primary btn-sm">
+                                    Edit
+                                </a>
+
+                                <form method="POST"
+                                      action="{% url 'delete_application' application.id %}">
+
+                                    {% csrf_token %}
+
+                                    <button type="submit"
+                                            class="btn btn-danger btn-sm">
+                                        Delete
+                                    </button>
+
+                                </form>
+
+                            </div>
+
+                        </td>
+
+                    </tr>
+
+                    {% empty %}
+
+                    <tr>
+                        <td colspan="5" class="text-center">
+                            No applications found.
+                        </td>
+                    </tr>
+
+                    {% endfor %}
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <!-- Pagination -->
+
+    <div class="pagination">
+
+        {% if applications.has_previous %}
+
+            <a href="?page={{ applications.previous_page_number }}{% if request.GET.status %}&status={{ request.GET.status }}{% endif %}{% if request.GET.search %}&search={{ request.GET.search }}{% endif %}{% if request.GET.sort %}&sort={{ request.GET.sort }}{% endif %}"
+               class="btn btn-outline-primary btn-sm">
+                Previous
+            </a>
+
+        {% endif %}
+
+        <span class="page-info">
+            Page {{ applications.number }} of {{ applications.paginator.num_pages }}
+        </span>
+
+        {% if applications.has_next %}
+
+            <a href="?page={{ applications.next_page_number }}{% if request.GET.status %}&status={{ request.GET.status }}{% endif %}{% if request.GET.search %}&search={{ request.GET.search }}{% endif %}{% if request.GET.sort %}&sort={{ request.GET.sort }}{% endif %}"
+               class="btn btn-outline-primary btn-sm">
+                Next
+            </a>
+
+        {% endif %}
+
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,79 @@
+
+{% extends 'accounts/base.html' %}
+
+{% block content %}
+
+<div class="form-page">
+
+    <div class="form-card">
+
+        <h1 class="page-title">Edit Application</h1>
+
+        <p class="form-subtitle">
+            Update the details of your job application.
+        </p>
+
+        <form method="POST">
+
+            {% csrf_token %}
+
+            <!-- Non-field Errors -->
+            {% if form.non_field_errors %}
+                <div class="alert alert-danger">
+                    {{ form.non_field_errors }}
+                </div>
+            {% endif %}
+
+            <!-- Individual Field Errors -->
+            {% for field in form %}
+                {% for error in field.errors %}
+                    <div class="alert alert-danger">
+                        {{ error }}
+                    </div>
+                {% endfor %}
+            {% endfor %}
+
+            <!-- Company -->
+            <div class="mb-3">
+                <label class="form-label">
+                    Company
+                </label>
+                {{ form.company }}
+            </div>
+
+            <!-- Role -->
+            <div class="mb-3">
+                <label class="form-label">
+                    Role
+                </label>
+                {{ form.role }}
+            </div>
+
+            <!-- Status -->
+            <div class="mb-3">
+                <label class="form-label">
+                    Status
+                </label>
+                {{ form.status }}
+            </div>
+
+            <!-- Buttons -->
+            <div class="form-actions">
+
+                <button type="submit" class="btn btn-success">
+                    Update Application
+                </button>
+
+                <a href="{% url 'application_list' %}" class="btn btn-secondary">
+                    Cancel
+                </a>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,413 @@
+[
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$7CNMkd2FZeXTyYVPzeOv1h$wuZcTclayu7/pWemB4K2dKDIdeK02BuYwjkrcxj9BP0=",
+    "last_login": "2026-09-07T18:47:53.519Z",
+    "is_superuser": true,
+    "username": "Samridhi",
+    "first_name": "",
+    "last_name": "",
+    "email": "bansalsamridhi06@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-08-10T18:22:34.716Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$kTlxZuy6bzgTr4qIdGUeFk$O8xc/G/nHX0n4oakVotRQK0MH93vh8X/26jTX1a9LYQ=",
+    "last_login": "2026-09-19T19:36:53.083Z",
+    "is_superuser": true,
+    "username": "samridhi123",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-09-09T18:08:57.610Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$7csRi3giYwk8p99YB70xU7$2hEa+72/Xc5BbcGNbx3EWgCydVcUPZ0YdjjMhnpkzn4=",
+    "last_login": "2026-10-26T11:48:04.437Z",
+    "is_superuser": true,
+    "username": "shiva",
+    "first_name": "",
+    "last_name": "",
+    "email": "shiva@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-10-25T18:44:34.343Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "18x9ozyqxyz1hyo749jdbhjp5ukhqw97",
+  "fields": {
+    "session_data": ".eJxVjMsOwiAQRf-FtSG8Cy7d-w1kYAapGkhKuzL-uzbpQrf3nHNfLMK21rgNWuKM7MwUO_1uCfKD2g7wDu3Wee5tXebEd4UfdPBrR3peDvfvoMKo3xr0JLK2xqAVaByU4FCVYAqBzVKRIQsQrFJSy-KQfCo6ex9SElNA0Oz9AebNODU:1x80rl:qdy-6iDUjK5Jg8wGR16WLEWLGYSGerbv_AZ8AB1E5cM",
+    "expire_date": "2026-10-03T19:36:53.089Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "2l3i17baltl70dozcabji5te438zg6kw",
+  "fields": {
+    "session_data": ".eJxVjDsOwyAQBe9CHSE-C5iU6X0GtLAQnERYMnYV5e6xJRdJOzPvvVnAba1h63kJE7Er0-zyyyKmZ26HoAe2-8zT3NZlivxI-Gk7H2fKr9vZ_h1U7HVfW5kUpai90oNNCD4mCyZ7WXxBEoiDUlZ4cAK0dJKigWKcKUC4A0D2-QLc0zdr:1xLJ7l:hMeWyZfmYbYaLzEtFWAIvNB3fc46IzO0hniMHxYrr74",
+    "expire_date": "2026-11-09T11:44:21.813Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "b7nh5v2lepvdkmqn6eq0ns3ja2h6ey4p",
+  "fields": {
+    "session_data": ".eJxVjDsOwyAQBe9CHSE-C5iU6X0GtLAQnERYMnYV5e6xJRdJOzPvvVnAba1h63kJE7Er0-zyyyKmZ26HoAe2-8zT3NZlivxI-Gk7H2fKr9vZ_h1U7HVfW5kUpai90oNNCD4mCyZ7WXxBEoiDUlZ4cAK0dJKigWKcKUC4A0D2-QLc0zdr:1xLJBM:zvQjrMEiswQkDaps6mcm3inpM4-Cjaoy-_bG-s02zNA",
+    "expire_date": "2026-11-09T11:48:04.448Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "wdyxw0ua7r49r7fgrncpf92mcdnebqyk",
+  "fields": {
+    "session_data": ".eJxVjMEOwiAQRP-FsyEgCKxH7_0GsruAVA1NSnsy_rtt0oPeJvPezFtEXJca157nOCZxFVqcfjtCfua2g_TAdp8kT22ZR5K7Ig_a5TCl_Lod7t9BxV63tfFkmY1VpDQiYy6OnPFA6aJ0KVwAYUsqA3iwbHUIpAwHdEnDOWTx-QL1RTgA:1wtUff:zK877WGm2EG5Zs76XAt8Spzv5Uz8tiE1YD0IW7-CiF0",
+    "expire_date": "2026-08-24T18:24:23.002Z"
+  }
+},
+{
+  "model": "accounts.application",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "samridhi123"
+    ],
+    "company": "Microsoft",
+    "role": "Backend Developer",
+    "status": "SELECTED",
+    "applied_date": "2026-08-11"
+  }
+},
+{
+  "model": "accounts.application",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "samridhi123"
+    ],
+    "company": "Amazon",
+    "role": "Python Backend Developer",
+    "status": "APPLIED",
+    "applied_date": "2026-08-11"
+  }
+},
+{
+  "model": "accounts.application",
+  "pk": 4,
+  "fields": {
+    "user": [
+      "samridhi123"
+    ],
+    "company": "Google",
+    "role": "Backend Developer",
+    "status": "INTERVIEW",
+    "applied_date": "2026-09-08"
+  }
+},
+{
+  "model": "accounts.application",
+  "pk": 5,
+  "fields": {
+    "user": [
+      "samridhi123"
+    ],
+    "company": "Infosys",
+    "role": "Python Developer",
+    "status": "INTERVIEW",
+    "applied_date": "2026-09-11"
+  }
+},
+{
+  "model": "accounts.application",
+  "pk": 6,
+  "fields": {
+    "user": [
+      "samridhi123"
+    ],
+    "company": "google",
+    "role": "sde1",
+    "status": "APPLIED",
+    "applied_date": "2026-09-11"
+  }
+},
+{
+  "model": "accounts.application",
+  "pk": 7,
+  "fields": {
+    "user": [
+      "samridhi123"
+    ],
+    "company": "google",
+    "role": "\"\"",
+    "status": "INTERVIEW",
+    "applied_date": "2026-09-12"
+  }
+},
+{
+  "model": "accounts.application",
+  "pk": 11,
+  "fields": {
+    "user": [
+      "shiva"
+    ],
+    "company": "google",
+    "role": "developer",
+    "status": "INTERVIEW",
+    "applied_date": "2026-10-26"
+  }
+},
+{
+  "model": "accounts.application",
+  "pk": 12,
+  "fields": {
+    "user": [
+      "shiva"
+    ],
+    "company": "google",
+    "role": "swe",
+    "status": "APPLIED",
+    "applied_date": "2026-10-26"
+  }
+},
+{
+  "model": "accounts.application",
+  "pk": 13,
+  "fields": {
+    "user": [
+      "shiva"
+    ],
+    "company": "Google",
+    "role": "Software Engineer",
+    "status": "APPLIED",
+    "applied_date": "2026-10-26"
+  }
+},
+{
+  "model": "accounts.application",
+  "pk": 14,
+  "fields": {
+    "user": [
+      "shiva"
+    ],
+    "company": "Google",
+    "role": "Backend Developer",
+    "status": "APPLIED",
+    "applied_date": "2026-10-31"
+  }
+},
+{
+  "model": "accounts.application",
+  "pk": 15,
+  "fields": {
+    "user": [
+      "shiva"
+    ],
+    "company": "Amazon",
+    "role": "Backend Developer",
+    "status": "APPLIED",
+    "applied_date": "2026-10-31"
+  }
+},
+{
+  "model": "accounts.application",
+  "pk": 16,
+  "fields": {
+    "user": [
+      "Samridhi"
+    ],
+    "company": "Google",
+    "role": "Software Engineer",
+    "status": "INTERVIEW",
+    "applied_date": "2026-12-24"
+  }
+},
+{
+  "model": "accounts.application",
+  "pk": 17,
+  "fields": {
+    "user": [
+      "Samridhi"
+    ],
+    "company": "Amazon",
+    "role": "Backend Developer",
+    "status": "APPLIED",
+    "applied_date": "2026-12-25"
+  }
+},
+{
+  "model": "accounts.resume",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "Samridhi"
+    ],
+    "resume": "resumes/Samridhi_Bansal_Resume_HnKZIwe.pdf",
+    "uploaded_at": "2026-12-15T07:40:59.303Z"
+  }
+},
+{
+  "model": "accounts.applicationstatushistory",
+  "pk": 1,
+  "fields": {
+    "application": 16,
+    "old_status": "APPLIED",
+    "new_status": "INTERVIEW",
+    "changed_at": "2026-12-24T13:36:27.688Z"
+  }
+},
+{
+  "model": "accounts.applicationstatushistory",
+  "pk": 2,
+  "fields": {
+    "application": 17,
+    "old_status": "",
+    "new_status": "APPLIED",
+    "changed_at": "2026-12-25T11:05:34.933Z"
+  }
+},
+{
+  "model": "authtoken.token",
+  "pk": "324a65103e3fae608912b743fc06f6eb5b1e26fc",
+  "fields": {
+    "user": [
+      "shiva"
+    ],
+    "created": "2026-10-31T05:50:50.252Z"
+  }
+},
+{
+  "model": "authtoken.token",
+  "pk": "c01357caa2f761ef31f56130bf7996afff08abcf",
+  "fields": {
+    "user": [
+      "Samridhi"
+    ],
+    "created": "2026-12-15T03:36:56.006Z"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 1,
+  "fields": {
+    "action_time": "2026-08-10T18:26:42.291Z",
+    "user": [
+      "Samridhi"
+    ],
+    "content_type": [
+      "accounts",
+      "application"
+    ],
+    "object_id": "2",
+    "object_repr": "Microsoft",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 2,
+  "fields": {
+    "action_time": "2026-08-11T12:07:17.790Z",
+    "user": [
+      "Samridhi"
+    ],
+    "content_type": [
+      "accounts",
+      "application"
+    ],
+    "object_id": "2",
+    "object_repr": "Microsoft",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Status\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 3,
+  "fields": {
+    "action_time": "2026-08-11T12:07:56.575Z",
+    "user": [
+      "Samridhi"
+    ],
+    "content_type": [
+      "accounts",
+      "application"
+    ],
+    "object_id": "2",
+    "object_repr": "Microsoft",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 4,
+  "fields": {
+    "action_time": "2026-08-11T12:14:18.306Z",
+    "user": [
+      "Samridhi"
+    ],
+    "content_type": [
+      "accounts",
+      "application"
+    ],
+    "object_id": "2",
+    "object_repr": "Microsoft",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 5,
+  "fields": {
+    "action_time": "2026-08-11T12:19:31.928Z",
+    "user": [
+      "Samridhi"
+    ],
+    "content_type": [
+      "accounts",
+      "application"
+    ],
+    "object_id": "3",
+    "object_repr": "Amazon",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 6,
+  "fields": {
+    "action_time": "2026-08-11T12:19:39.791Z",
+    "user": [
+      "Samridhi"
+    ],
+    "content_type": [
+      "accounts",
+      "application"
+    ],
+    "object_id": "3",
+    "object_repr": "Amazon",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+}
+]
