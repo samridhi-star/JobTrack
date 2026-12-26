@@ -1,18 +1,24 @@
 # JobTrack – Job Application Tracking System
 
-A full-stack Job Application Tracking System built using **Python, Django, Django REST Framework and PostgreSQL**.
+A full-stack Job Application Tracking System built using **Python, Django, Django REST Framework, and PostgreSQL**.
 
-JobTrack helps users manage their job applications, track application progress, maintain resumes and monitor their job search through analytics.
+JobTrack helps users manage job applications, track application progress, maintain resumes, and monitor their job search through analytics.
+
+## Live Demo
+
+- **Live Website:** https://jobtrack-vcc3.onrender.com
+- **Swagger API Documentation:** https://jobtrack-vcc3.onrender.com/api/docs/
+- **GitHub Repository:** https://github.com/samridhi-star/JobTrack
 
 ## Features
 
-### User Authentication
+### 1. User Authentication
 - User Registration and Login
 - Secure Password Management
 - Token-Based API Authentication
 - User-specific Data Access
 
-### Job Application Management
+### 2. Job Application Management
 - Add, View, Update and Delete Applications
 - Track Application Status:
   - Applied
@@ -23,7 +29,7 @@ JobTrack helps users manage their job applications, track application progress, 
 - Filter Applications by Status
 - Sorting and Pagination
 
-### Additional Features
+### 3. Additional Features
 - User Profile Management
 - Resume Upload and Management
 - Application Status History
@@ -31,7 +37,7 @@ JobTrack helps users manage their job applications, track application progress, 
 - Database Transactions
 - API Validation and Error Handling
 
-### REST API
+### 4. REST API
 - Django REST Framework
 - Token Authentication
 - CRUD APIs
@@ -48,7 +54,10 @@ JobTrack helps users manage their job applications, track application progress, 
 | Database | PostgreSQL |
 | Frontend | HTML, CSS, Bootstrap |
 | API Documentation | drf-spectacular, Swagger UI |
-| Tools | VS Code, Git, GitHub |
+| Deployment | Render |
+| Database Hosting | Neon PostgreSQL |
+| Version Control | Git, GitHub |
+| Development Tools | VS Code |
 
 ## Project Structure
 
@@ -83,14 +92,14 @@ JobTrack/
 
 ## Installation and Setup
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/JobTrack.git
+git clone https://github.com/samridhi-star/JobTrack.git
 cd JobTrack
 ```
 
-### 2. Create a virtual environment
+### 2. Create a Virtual Environment
 
 ```bash
 python -m venv venv
@@ -102,15 +111,15 @@ Activate it on Windows:
 venv\Scripts\activate
 ```
 
-### 3. Install dependencies
+### 3. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Configure environment variables
+### 4. Configure Environment Variables
 
-Create a `.env` file in the project root.
+Create a `.env` file in the project root directory.
 
 Configure the following variables:
 
@@ -126,21 +135,23 @@ DB_HOST=localhost
 DB_PORT=5432
 ```
 
-Use your own PostgreSQL database credentials. Never upload your `.env` file to GitHub.
+Use your own PostgreSQL database credentials.
 
-### 5. Apply migrations
+**Important:** Never upload your `.env` file or database credentials to GitHub.
+
+### 5. Apply Database Migrations
 
 ```bash
 python manage.py migrate
 ```
 
-### 6. Run the development server
+### 6. Run the Development Server
 
 ```bash
 python manage.py runserver
 ```
 
-Open:
+Open your browser:
 
 ```text
 http://127.0.0.1:8000/
@@ -148,19 +159,22 @@ http://127.0.0.1:8000/
 
 ## API Documentation
 
-Swagger documentation is available at:
+Swagger documentation:
 
-```text
-http://127.0.0.1:8000/api/docs/
-```
+https://jobtrack-vcc3.onrender.com/api/docs/
 
 API schema:
 
+https://jobtrack-vcc3.onrender.com/api/schema/
+
+For local development:
+
 ```text
+http://127.0.0.1:8000/api/docs/
 http://127.0.0.1:8000/api/schema/
 ```
 
-### Main API Endpoints
+## Main API Endpoints
 
 | Method | Endpoint | Purpose |
 |---|---|---|
@@ -170,7 +184,7 @@ http://127.0.0.1:8000/api/schema/
 | GET, PATCH | `/api/profile/` | User Profile |
 | POST | `/api/change-password/` | Change Password |
 | GET, POST, DELETE | `/api/resume/` | Resume Management |
-| GET | `/api/<id>/history/` | Application Status History |
+| GET, POST | `/api/<id>/history/` | Application Status History |
 | GET | `/api/analytics/` | Application Analytics |
 
 Protected endpoints require token authentication.
@@ -182,6 +196,15 @@ Run the automated test suite using:
 ```bash
 python manage.py test
 ```
+
+## Deployment
+
+JobTrack is deployed using:
+
+- **Render** – Web application hosting
+- **Neon** – PostgreSQL database hosting
+
+Production environment variables are configured securely through the Render dashboard.
 
 ## Learning Outcomes
 
@@ -197,6 +220,7 @@ Through this project, I practised:
 - API Documentation
 - Frontend Integration
 - Application Security
+- Deployment and PostgreSQL Integration
 
 ## Author
 
@@ -204,6 +228,4 @@ Through this project, I practised:
 
 Computer Science Engineering Student
 
----
-
-*JobTrack is a personal learning project developed to strengthen practical backend development and full-stack development skills.*
+JobTrack is a personal learning project developed to strengthen practical backend development and full-stack development skills.
