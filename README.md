@@ -13,27 +13,21 @@ JobTrack helps users manage job applications, track application progress, mainta
 ## Screenshots
 
 ### 1. Login Page
-
 ![Login Page](screenshots/login.png)
 
 ### 2. Signup Page
-
 ![Signup Page](screenshots/signup.png)
 
 ### 3. Dashboard
-
 ![Dashboard](screenshots/dashboard.png)
 
 ### 4. Application List
-
 ![Application List](screenshots/applications.png)
 
 ### 5. Add Application
-
 ![Add Application](screenshots/add-application.png)
 
 ### 6. Swagger API Documentation
-
 ![Swagger API Documentation](screenshots/swagger.png)
 
 ## Features
