@@ -6,7 +6,7 @@ JobTrack helps users manage job applications, track application progress, mainta
 
 ## Live Demo
 
-- **Live Website:** https://jobtrack-vcc3.onrender.com
+- **Live Website:** https://jobtrack-vcc3.onrender.com/login/
 - **Swagger API Documentation:** https://jobtrack-vcc3.onrender.com/api/docs/
 - **GitHub Repository:** https://github.com/samridhi-star/JobTrack
 
@@ -159,11 +159,11 @@ http://127.0.0.1:8000/
 
 ## API Documentation
 
-Swagger documentation:
+Live Swagger documentation:
 
 https://jobtrack-vcc3.onrender.com/api/docs/
 
-API schema:
+Live API schema:
 
 https://jobtrack-vcc3.onrender.com/api/schema/
 
