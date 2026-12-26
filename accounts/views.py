@@ -11,7 +11,10 @@ from django.views.decorators.http import require_POST
 from django.shortcuts import render
 
 def home(request):
-    return render(request, 'base.html')
+    if request.user.is_authenticated:
+        return redirect('dashboard')
+
+    return redirect('login')
     
 
 @login_required
